@@ -1,0 +1,2 @@
+# No third-party dependencies. Python 3.11+ standard library only.
+# Optional for Lesson 13 exploration: fastapi and uvicorn (not required for tests).
